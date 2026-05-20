@@ -1,25 +1,28 @@
-# Welcome to the DungeonsTower Wiki! 👋
+# Welcome to the DungeonsTower Wiki!
 
-**DungeonsTower** เป็นปลั๊กอินสถาปัตยกรรมแบบ Procedural Dungeon Generation สำหรับเซิร์ฟเวอร์ Minecraft (Paper 1.21+) ที่ช่วยให้ผู้ดูแลระบบสามารถสร้างดันเจี้ยนหรือเขาวงกตแนวตั้ง (Tower) ได้อย่างรวดเร็วผ่านไฟล์คอนฟิก JSON พร้อมระบบออกแบบและจัดการห้องต่างๆ ด้วย Schematic (WorldEdit/FAWE) อย่างมีประสิทธิภาพ
+**DungeonsTower** is an advanced Minecraft plugin designed to generate massive, multi-floor dungeon mazes. It reads grid-based structural data from JSON files and physically builds them in a dedicated void world using WorldEdit schematics.
 
----
+Whether you want to create endless labyrinths, structured boss towers, or procedurally generated event maps, DungeonsTower handles the heavy lifting of carving paths and pasting custom-designed rooms.
 
-## 🚀 ฟีเจอร์เด่น (Key Features)
+## 📦 Requirements
+Before running DungeonsTower, ensure your server meets the following requirements:
+* **Server Software:** PaperMC (1.21.1+)
+* **Java Version:** Java 21
+* **Required Dependencies:**
+  * [WorldEdit](https://enginehub.org/worldedit/) (v7.3.6+) or FAWE
+  * [Multiverse-Core](https://dev.bukkit.org/projects/multiverse-core) (Used to automatically manage the `world_dungeon` void world)
+* **Optional Dependencies:**
+  * [PlaceholderAPI](https://placeholderapi.com/) (For real-time player location stats)
 
-* **Async Processing:** ระบบจำลองและสร้างดันเจี้ยนแบบ Asynchronous ไม่ทำให้เซิร์ฟเวอร์กระตุกหรือเกิด TPS drop
-* **Vertical Multi-Tower Segmenting:** ระบบคำนวณความสูงอัตโนมัติ หากดันเจี้ยนมีความสูงเกินขีดจำกัดของโลก (`Y: 319`) ระบบจะทำการแบ่งชั้นขึ้นหอคอยต้นใหม่ข้างๆ ให้ทันที
-* **Dynamic Schematic Customization:** รองรับการจัดวางไฟล์โครงสร้าง `.schem` ตามประเภทและรูปทรงของห้องแบบสุ่มจุดเกิด (Variation)
-* **Built-in Platform Designer:** มีเครื่องมือสร้างแพลตฟอร์มจำลอง (Sandbox Area) ในพิกัดติดลบเพื่อให้แอดมินเข้าไปสร้าง/แก้ไขห้องเฉพาะตัว และบันทึกกลับเป็นไฟล์ Schematic ได้ทันทีผ่านคำสั่งในเกม
-* **Smart Grid Protection:** ปกป้องบล็อกที่เป็นโครงสร้างหลักของแพลตฟอร์มจากการทุบทำลายหรือแรงระเบิดโดยไม่ตั้งใจ
-* **PlaceholderAPI Support:** ดึงข้อมูลดันเจี้ยน, ชั้นปัจจุบัน, และประเภทของห้องที่ผู้เล่นกำลังยืนอยู่ไปแสดงผลบน Scoreboard หรือ Bossbar ได้
+## 🚀 Quick Setup
+1. Drop the `DungeonsTower-x.x.x.jar` into your `plugins` folder.
+2. Ensure you have **WorldEdit** and **Multiverse-Core** installed.
+3. Restart your server.
+4. The plugin will automatically create a new void world named `world_dungeon`.
+5. Place your maze blueprint JSON files inside `plugins/DungeonsTower/muze/`.
+6. Use `/dt maze build <filename>` to start generating!
 
----
-
-## 🛠️ ความต้องการของระบบ (Requirements)
-
-ก่อนการใช้งาน ตรวจสอบให้แน่ใจว่าเซิร์ฟเวอร์ของคุณมีสิ่งเหล่านี้ครบถ้วน:
-1. **Java 21** (บังคับสำหรับ Minecraft 1.21+)
-2. **Paper API (1.21.1+)**
-3. **WorldEdit** หรือ **FastAsyncWorldEdit (FAWE)** (เปิดใช้งานแล้ว)
-4. **Multiverse-Core** (สำหรับจัดการโลก `world_dungeon`)
-5. **PlaceholderAPI** *(ตัวเลือกเสริม - สำหรับแสดงผลข้อมูล)*
+## 🗺️ How It Works (The Short Version)
+1. **JSON Parsing:** The plugin reads a `.json` file that defines floors, cells, and room types (e.g., `CORNER`, `STRAIGHT`, `BOSS`).
+2. **Solid Generation:** It creates a giant solid block of your chosen material in `world_dungeon`.
+3. **Carving & Pasting:** It carves out the hallways and pastes your custom `.schem` files for specific rooms seamlessly into the maze.
