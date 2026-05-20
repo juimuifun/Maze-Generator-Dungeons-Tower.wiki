@@ -6,7 +6,7 @@ Whether you want to create endless labyrinths, structured boss towers, or proced
 
 ## 📦 Requirements
 Before running DungeonsTower, ensure your server meets the following requirements:
-* **Server Software:** PaperMC (1.21.1+)
+* **Server Software:** PaperMC (1.21.1+) *(Note: Currently only tested on 1.21.11, where it is fully functional)*
 * **Java Version:** Java 21
 * **Required Dependencies:**
   * [WorldEdit](https://enginehub.org/worldedit/) (v7.3.6+) or FAWE
