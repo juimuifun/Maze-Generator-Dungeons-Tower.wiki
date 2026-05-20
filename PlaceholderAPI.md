@@ -1,6 +1,3 @@
-### Page 4: PlaceholderAPI (`PlaceholderAPI.md`)
-
-```markdown
 # PlaceholderAPI Integration
 
 DungeonsTower hooking into [PlaceholderAPI](https://placeholderapi.com/) allows you to display real-time dungeon statistics to your players on scoreboards, action bars, or chat.
