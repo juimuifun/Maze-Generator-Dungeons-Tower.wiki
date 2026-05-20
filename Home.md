@@ -1,1 +1,25 @@
-Welcome to the Maze-Generator-Dungeons-Tower wiki!
+# Welcome to the DungeonsTower Wiki! 👋
+
+**DungeonsTower** เป็นปลั๊กอินสถาปัตยกรรมแบบ Procedural Dungeon Generation สำหรับเซิร์ฟเวอร์ Minecraft (Paper 1.21+) ที่ช่วยให้ผู้ดูแลระบบสามารถสร้างดันเจี้ยนหรือเขาวงกตแนวตั้ง (Tower) ได้อย่างรวดเร็วผ่านไฟล์คอนฟิก JSON พร้อมระบบออกแบบและจัดการห้องต่างๆ ด้วย Schematic (WorldEdit/FAWE) อย่างมีประสิทธิภาพ
+
+---
+
+## 🚀 ฟีเจอร์เด่น (Key Features)
+
+* **Async Processing:** ระบบจำลองและสร้างดันเจี้ยนแบบ Asynchronous ไม่ทำให้เซิร์ฟเวอร์กระตุกหรือเกิด TPS drop
+* **Vertical Multi-Tower Segmenting:** ระบบคำนวณความสูงอัตโนมัติ หากดันเจี้ยนมีความสูงเกินขีดจำกัดของโลก (`Y: 319`) ระบบจะทำการแบ่งชั้นขึ้นหอคอยต้นใหม่ข้างๆ ให้ทันที
+* **Dynamic Schematic Customization:** รองรับการจัดวางไฟล์โครงสร้าง `.schem` ตามประเภทและรูปทรงของห้องแบบสุ่มจุดเกิด (Variation)
+* **Built-in Platform Designer:** มีเครื่องมือสร้างแพลตฟอร์มจำลอง (Sandbox Area) ในพิกัดติดลบเพื่อให้แอดมินเข้าไปสร้าง/แก้ไขห้องเฉพาะตัว และบันทึกกลับเป็นไฟล์ Schematic ได้ทันทีผ่านคำสั่งในเกม
+* **Smart Grid Protection:** ปกป้องบล็อกที่เป็นโครงสร้างหลักของแพลตฟอร์มจากการทุบทำลายหรือแรงระเบิดโดยไม่ตั้งใจ
+* **PlaceholderAPI Support:** ดึงข้อมูลดันเจี้ยน, ชั้นปัจจุบัน, และประเภทของห้องที่ผู้เล่นกำลังยืนอยู่ไปแสดงผลบน Scoreboard หรือ Bossbar ได้
+
+---
+
+## 🛠️ ความต้องการของระบบ (Requirements)
+
+ก่อนการใช้งาน ตรวจสอบให้แน่ใจว่าเซิร์ฟเวอร์ของคุณมีสิ่งเหล่านี้ครบถ้วน:
+1. **Java 21** (บังคับสำหรับ Minecraft 1.21+)
+2. **Paper API (1.21.1+)**
+3. **WorldEdit** หรือ **FastAsyncWorldEdit (FAWE)** (เปิดใช้งานแล้ว)
+4. **Multiverse-Core** (สำหรับจัดการโลก `world_dungeon`)
+5. **PlaceholderAPI** *(ตัวเลือกเสริม - สำหรับแสดงผลข้อมูล)*
