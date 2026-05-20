@@ -15,3 +15,13 @@ custom-base-blocks:
 # DO NOT EDIT MANUALLY. 
 # The plugin uses this to track which mazes are built and where they are physically located.
 built-mazes: []
+```
+
+## Changing Maze Blocks In-Game
+
+You don't need to touch the config file to change a maze's blocks. You can do it in-game:
+
+```shell
+/dt maze setblock goblin_cave 40%stone,60%cobblestone
+/dt maze rebuild goblin_cave
+```
