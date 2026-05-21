@@ -51,3 +51,17 @@ If your JSON data defines a boss room that takes up a 3x3 grid, you need to desi
 ```
 
 This will generate a massive platform equivalent to 3x3 cells. When you save it, the plugin will output `BOSS_3x3_1.schem`, which it will automatically paste whenever it detects a 3x3 Boss cell group in your JSON!
+
+## Schematic Variations & Design Tips
+
+To prevent your dungeons from feeling too repetitive, we highly recommend creating multiple variations for each shape. Here is a good baseline for the number of variations you should aim for:
+
+* **Intersections & Turns (`CORNER`, `T_JUNCTION`, `CROSSROAD`):** 5 - 7 variations.
+* **Straight Paths (`STRAIGHT`):** 4 - 5 variations.
+* **Dead Ends (`DEADEND`):** 3 - 5 variations.
+
+**Design Technique: Diluting Points of Interest**
+
+Avoid putting a major Point of Interest (POI) in every single variation. For example, if Variation 1 has a fountain and Variation 2 has a statue, Variations 3, 4, and 5 should be relatively empty—containing only basic pillars, rubble, or ruins. 
+
+This helps "dilute" the special rooms so players don't feel like they are seeing the exact same fountain everywhere they look!
